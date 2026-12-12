@@ -1,17 +1,24 @@
 <div align="center">
-  <a href="https://saiprasanna7075-prog.github.io/saiprasanna7075-prog/">
-    <img src="./hero-3d.svg" alt="Sai Prasanna — 3D AI Systems & 4K Interactive Profile" width="100%" />
+  <a href="https://saiprasanna7075-prog.github.io/">
+    <img src="./hero-3d.svg" alt="SAI — THE DIGITAL UNIVERSE | Sai Prasanna Anjaneyulu" width="100%" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://saiprasanna7075-prog.github.io/saiprasanna7075-prog/">
-    <img src="https://img.shields.io/badge/🚀_Launch_Interactive_3D_4K_Web-Open_Experience-00f0ff?style=for-the-badge&labelColor=05070d" alt="Launch 3D 4K Web" />
+  <a href="https://saiprasanna7075-prog.github.io/">
+    <img src="https://img.shields.io/badge/✦_ENTER_MY_3D_UNIVERSE-Launch_Interactive_Museum-00E5FF?style=for-the-badge&labelColor=050508" alt="Enter My 3D Universe" />
   </a>
   <a href="https://github.com/saiprasanna7075-prog?tab=repositories">
-    <img src="https://img.shields.io/badge/⚡_All_Repositories-7_Projects-a855f7?style=for-the-badge&labelColor=05070d" alt="Repositories" />
+    <img src="https://img.shields.io/badge/⚡_All_Repositories-Explore_Code-8B5CF6?style=for-the-badge&labelColor=050508" alt="All Repositories" />
   </a>
 </p>
+
+<p align="center">
+  <strong>AI Developer | 3D Artist | Creative Technologist</strong><br/>
+  <em>B.Tech Computer Science — Artificial Intelligence &amp; Data Science · Amrita Vishwa Vidyapeetham</em>
+</p>
+
+---
 
 <h3 align="center">✨ Click Any 3D Project Model to Open the Project ✨</h3>
 
@@ -46,4 +53,8 @@
   <a href="https://github.com/saiprasanna7075-prog/hostel-management-system">
     <img src="./cards/hostel-management-system.svg" alt="Hostel Management System" width="49%" />
   </a>
+</p>
+
+<p align="center">
+  <sub><strong>THE FUTURE IS NOT FOUND. IT IS CREATED.</strong></sub>
 </p>

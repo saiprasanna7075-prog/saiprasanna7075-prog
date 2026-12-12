@@ -1,65 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 460" width="100%" height="100%" role="img" aria-label="Sai Prasanna - 3D Interactive GitHub Profile">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 460" width="100%" height="100%" role="img" aria-label="SAI — THE DIGITAL UNIVERSE | Sai Prasanna Anjaneyulu">
   <defs>
-    <!-- Deep Space Cosmic Gradient -->
-    <radialGradient id="hero-bg" cx="50%" cy="45%" r="70%">
+    <radialGradient id="hero-bg" cx="50%" cy="45%" r="72%">
       <stop offset="0%" stop-color="#17163b"/>
       <stop offset="50%" stop-color="#090d1a"/>
-      <stop offset="100%" stop-color="#04060c"/>
+      <stop offset="100%" stop-color="#050508"/>
     </radialGradient>
 
-    <!-- Center Halo -->
     <radialGradient id="center-halo" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
-      <stop offset="45%" stop-color="#8b5cf6" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#04060c" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#8B5CF6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#050508" stop-opacity="0"/>
     </radialGradient>
 
-    <!-- Name 3D Extrusion / Metallic Gradient -->
     <linearGradient id="name-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="40%" stop-color="#e0f2fe"/>
-      <stop offset="75%" stop-color="#7dd3fc"/>
-      <stop offset="100%" stop-color="#c084fc"/>
+      <stop offset="0%" stop-color="#F5F5F7"/>
+      <stop offset="45%" stop-color="#bae6fd"/>
+      <stop offset="78%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#D4AF37"/>
     </linearGradient>
 
     <linearGradient id="neon-bar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#00f0ff"/>
-      <stop offset="50%" stop-color="#a855f7"/>
-      <stop offset="75%" stop-color="#ec4899"/>
-      <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="78%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
     </linearGradient>
 
-    <!-- 3D Cube Face Gradients -->
     <linearGradient id="iso-top" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#67e8f9" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.3"/>
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.35"/>
     </linearGradient>
     <linearGradient id="iso-left" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.4"/>
-      <stop offset="100%" stop-color="#1e1b4b" stop-opacity="0.6"/>
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#050508" stop-opacity="0.8"/>
     </linearGradient>
     <linearGradient id="iso-right" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#1e1b4b" stop-opacity="0.65"/>
-    </linearGradient>
-    <linearGradient id="crystal-core" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#22d3ee"/>
-      <stop offset="50%" stop-color="#c084fc"/>
-      <stop offset="100%" stop-color="#f472b6"/>
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#050508" stop-opacity="0.8"/>
     </linearGradient>
 
-    <!-- Floor Grid Fade -->
     <linearGradient id="grid-alpha" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
       <stop offset="40%" stop-color="#ffffff" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.72"/>
     </linearGradient>
     <mask id="floor-mask">
       <rect x="0" y="260" width="1440" height="200" fill="url(#grid-alpha)"/>
     </mask>
 
-    <!-- Glow Filters -->
     <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="5" result="blur"/>
       <feMerge>
@@ -75,9 +64,8 @@
       </feMerge>
     </filter>
 
-    <!-- Orbital Paths -->
-    <path id="center-orbit-1" d="M -390,0 A 390,95 0 1,0 390,0 A 390,95 0 1,0 -390,0"/>
-    <path id="center-orbit-2" d="M -340,0 A 340,82 0 1,0 340,0 A 340,82 0 1,0 -340,0"/>
+    <path id="center-orbit-1" d="M -420,0 A 420,96 0 1,0 420,0 A 420,96 0 1,0 -420,0"/>
+    <path id="center-orbit-2" d="M -365,0 A 365,82 0 1,0 365,0 A 365,82 0 1,0 -365,0"/>
 
     <clipPath id="hero-clip">
       <rect x="1" y="1" width="1438" height="458" rx="24"/>
@@ -87,172 +75,103 @@
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-
-    @keyframes float-slow {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-14px); }
-    }
-    @keyframes float-alt {
-      0%, 100% { transform: translateY(-10px); }
-      50% { transform: translateY(8px); }
-    }
-    @keyframes core-pulse {
-      0%, 100% { opacity: 0.7; transform: scale(0.96); }
-      50% { opacity: 1; transform: scale(1.06); }
-    }
-    @keyframes dash-orbit {
-      to { stroke-dashoffset: -64; }
-    }
-    @keyframes beam-sweep {
-      0% { transform: translateX(-350px); opacity: 0; }
-      20% { opacity: 0.9; }
-      80% { opacity: 0.9; }
-      100% { transform: translateX(1500px); opacity: 0; }
-    }
-    @keyframes twinkle {
-      0%, 100% { opacity: 0.25; }
-      50% { opacity: 0.95; }
-    }
-
+    @keyframes float-slow { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-14px); } }
+    @keyframes float-alt { 0%, 100% { transform: translateY(-10px); } 50% { transform: translateY(8px); } }
+    @keyframes core-pulse { 0%, 100% { opacity: 0.65; transform: scale(0.96); } 50% { opacity: 1; transform: scale(1.06); } }
+    @keyframes dash-orbit { to { stroke-dashoffset: -64; } }
+    @keyframes beam-sweep { 0% { transform: translateX(-350px); opacity: 0; } 20% { opacity: 0.9; } 80% { opacity: 0.9; } 100% { transform: translateX(1500px); opacity: 0; } }
     .cube-l { animation: float-slow 5.2s ease-in-out infinite; }
     .cube-r { animation: float-alt 5.2s ease-in-out infinite; }
     .halo { animation: core-pulse 6s ease-in-out infinite; transform-origin: 720px 210px; }
     .orbit-dash { stroke-dasharray: 16 16; animation: dash-orbit 3s linear infinite; }
     .sweep { animation: beam-sweep 5.5s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
-    .star-a { animation: twinkle 3.2s ease-in-out infinite; }
-    .star-b { animation: twinkle 4.7s ease-in-out infinite 1s; }
   </style>
 
   <g clip-path="url(#hero-clip)">
-    <!-- Backdrop -->
     <rect width="1440" height="460" fill="url(#hero-bg)"/>
+    <ellipse class="halo" cx="720" cy="210" rx="480" ry="185" fill="url(#center-halo)"/>
 
-    <!-- Stars / Deep Space Nodes -->
-    <g fill="#e0f2fe">
-      <circle class="star-a" cx="120" cy="70" r="1.5"/>
-      <circle class="star-b" cx="290" cy="48" r="1.2"/>
-      <circle class="star-a" cx="460" cy="82" r="1.4"/>
-      <circle class="star-b" cx="980" cy="65" r="1.4"/>
-      <circle class="star-a" cx="1170" cy="52" r="1.6"/>
-      <circle class="star-b" cx="1330" cy="95" r="1.3"/>
-      <circle class="star-a" cx="55" cy="210" r="1.4"/>
-      <circle class="star-b" cx="1385" cy="225" r="1.5"/>
-    </g>
-
-    <!-- Central Holographic Aura -->
-    <ellipse class="halo" cx="720" cy="210" rx="460" ry="185" fill="url(#center-halo)"/>
-
-    <!-- 3D Perspective Grid Floor -->
-    <g mask="url(#floor-mask)" stroke="#38bdf8" stroke-width="1" opacity="0.32">
+    <!-- 3D Perspective Floor Grid -->
+    <g mask="url(#floor-mask)" stroke="#00E5FF" stroke-width="1" opacity="0.32">
       <line x1="720" y1="210" x2="-240" y2="460"/>
-      <line x1="720" y1="210" x2="-20" y2="460"/>
-      <line x1="720" y1="210" x2="180" y2="460"/>
-      <line x1="720" y1="210" x2="360" y2="460"/>
-      <line x1="720" y1="210" x2="510" y2="460"/>
-      <line x1="720" y1="210" x2="625" y2="460"/>
+      <line x1="720" y1="210" x2="20" y2="460"/>
+      <line x1="720" y1="210" x2="260" y2="460"/>
+      <line x1="720" y1="210" x2="480" y2="460"/>
       <line x1="720" y1="210" x2="720" y2="460"/>
-      <line x1="720" y1="210" x2="815" y2="460"/>
-      <line x1="720" y1="210" x2="930" y2="460"/>
-      <line x1="720" y1="210" x2="1080" y2="460"/>
-      <line x1="720" y1="210" x2="1260" y2="460"/>
-      <line x1="720" y1="210" x2="1460" y2="460"/>
+      <line x1="720" y1="210" x2="960" y2="460"/>
+      <line x1="720" y1="210" x2="1180" y2="460"/>
+      <line x1="720" y1="210" x2="1420" y2="460"/>
       <line x1="720" y1="210" x2="1680" y2="460"/>
-
       <line x1="0" y1="278" x2="1440" y2="278"/>
-      <line x1="0" y1="302" x2="1440" y2="302"/>
-      <line x1="0" y1="334" x2="1440" y2="334"/>
-      <line x1="0" y1="376" x2="1440" y2="376"/>
-      <line x1="0" y1="428" x2="1440" y2="428"/>
+      <line x1="0" y1="306" x2="1440" y2="306"/>
+      <line x1="0" y1="344" x2="1440" y2="344"/>
+      <line x1="0" y1="392" x2="1440" y2="392"/>
     </g>
 
-    <!-- Horizon Light Sweep -->
     <rect class="sweep" x="0" y="264" width="320" height="2" fill="url(#neon-bar)" filter="url(#glow)"/>
 
-    <!-- Center 3D Tilted Orbital Rings Framing the Name -->
-    <g transform="translate(720, 215)">
-      <g transform="rotate(-8)">
-        <ellipse cx="0" cy="0" rx="390" ry="95" fill="none" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.4"/>
-        <ellipse class="orbit-dash" cx="0" cy="0" rx="390" ry="95" fill="none" stroke="#67e8f9" stroke-opacity="0.55" stroke-width="1.5"/>
-        <circle r="4.5" fill="#38bdf8" filter="url(#glow)">
-          <animateMotion dur="6.5s" repeatCount="indefinite">
-            <mpath href="#center-orbit-1"/>
-          </animateMotion>
+    <!-- Center 3D Orbital Rings -->
+    <g transform="translate(720, 212)">
+      <g transform="rotate(-7)">
+        <ellipse class="orbit-dash" cx="0" cy="0" rx="420" ry="96" fill="none" stroke="#00E5FF" stroke-opacity="0.5" stroke-width="1.4"/>
+        <circle r="4.5" fill="#00E5FF" filter="url(#glow)">
+          <animateMotion dur="6.5s" repeatCount="indefinite"><mpath href="#center-orbit-1"/></animateMotion>
         </circle>
       </g>
-      <g transform="rotate(8)">
-        <ellipse cx="0" cy="0" rx="340" ry="82" fill="none" stroke="#c084fc" stroke-opacity="0.26" stroke-width="1.2"/>
-        <circle r="4" fill="#f472b6" filter="url(#glow)">
-          <animateMotion dur="5.2s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear">
-            <mpath href="#center-orbit-2"/>
-          </animateMotion>
+      <g transform="rotate(7)">
+        <ellipse cx="0" cy="0" rx="365" ry="82" fill="none" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="1.2"/>
+        <circle r="4" fill="#D4AF37" filter="url(#glow)">
+          <animateMotion dur="5.2s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#center-orbit-2"/></animateMotion>
         </circle>
       </g>
     </g>
 
-    <!-- LEFT 3D Isometric Glass Cube -->
-    <g transform="translate(175, 220)">
-      <g class="cube-l">
-        <polygon points="0,-28 22,0 0,28 -22,0" fill="url(#crystal-core)" opacity="0.9" filter="url(#glow)"/>
-        <polygon points="0,-68 60,-34 0,0 -60,-34" fill="url(#iso-top)" stroke="#7dd3fc" stroke-width="1.4"/>
-        <polygon points="-60,-34 0,0 0,68 -60,34" fill="url(#iso-left)" stroke="#38bdf8" stroke-width="1.3"/>
-        <polygon points="0,0 60,-34 60,34 0,68" fill="url(#iso-right)" stroke="#c084fc" stroke-width="1.3"/>
-        <circle cx="0" cy="-68" r="2.8" fill="#ffffff" filter="url(#glow)"/>
-        <circle cx="0" cy="0" r="2.5" fill="#38bdf8" filter="url(#glow)"/>
-      </g>
+    <!-- Flanking 3D Cubes -->
+    <g transform="translate(148, 220)" class="cube-l">
+      <polygon points="0,-62 54,-31 0,0 -54,-31" fill="url(#iso-top)" stroke="#00E5FF" stroke-width="1.4"/>
+      <polygon points="-54,-31 0,0 0,62 -54,31" fill="url(#iso-left)" stroke="#00E5FF" stroke-width="1.2"/>
+      <polygon points="0,0 54,-31 54,31 0,62" fill="url(#iso-right)" stroke="#8B5CF6" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(1292, 220)" class="cube-r">
+      <polygon points="0,-62 54,-31 0,0 -54,-31" fill="url(#iso-top)" stroke="#D4AF37" stroke-width="1.4"/>
+      <polygon points="-54,-31 0,0 0,62 -54,31" fill="url(#iso-left)" stroke="#8B5CF6" stroke-width="1.2"/>
+      <polygon points="0,0 54,-31 54,31 0,62" fill="url(#iso-right)" stroke="#D4AF37" stroke-width="1.2"/>
     </g>
 
-    <!-- RIGHT 3D Isometric Glass Cube -->
-    <g transform="translate(1265, 220)">
-      <g class="cube-r">
-        <polygon points="0,-28 22,0 0,28 -22,0" fill="url(#crystal-core)" opacity="0.9" filter="url(#glow)"/>
-        <polygon points="0,-68 60,-34 0,0 -60,-34" fill="url(#iso-top)" stroke="#e879f9" stroke-width="1.4"/>
-        <polygon points="-60,-34 0,0 0,68 -60,34" fill="url(#iso-left)" stroke="#818cf8" stroke-width="1.3"/>
-        <polygon points="0,0 60,-34 60,34 0,68" fill="url(#iso-right)" stroke="#f472b6" stroke-width="1.3"/>
-        <circle cx="0" cy="-68" r="2.8" fill="#ffffff" filter="url(#glow)"/>
-        <circle cx="0" cy="0" r="2.5" fill="#f472b6" filter="url(#glow)"/>
-      </g>
-    </g>
-
-    <!-- CENTERPIECE: SAI PRASANNA -->
+    <!-- Centered Identity -->
     <g transform="translate(720, 0)" text-anchor="middle">
-      <!-- Top Pill -->
-      <rect x="-155" y="72" width="310" height="30" rx="15" fill="#0f172a" fill-opacity="0.88" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1"/>
-      <text x="0" y="91.5" class="mono" font-size="11.5" font-weight="700" letter-spacing="2" fill="#7dd3fc">
-        3D · AI SYSTEMS · 4K VECTOR
+      <rect x="-185" y="64" width="370" height="30" rx="15" fill="#050508" fill-opacity="0.9" stroke="#D4AF37" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="0" y="83.5" class="mono" font-size="11.5" font-weight="700" letter-spacing="2.2" fill="#D4AF37">
+        SAI — THE DIGITAL UNIVERSE
       </text>
 
-      <!-- Subtle 3D Depth Shadow Text -->
-      <text x="4" y="199" class="sans" font-size="78" font-weight="900" letter-spacing="4" fill="#1e1b4b" opacity="0.85">
-        SAI PRASANNA
+      <text x="3" y="180" class="sans" font-size="60" font-weight="900" letter-spacing="3" fill="#1e1b4b" opacity="0.9">
+        SAI PRASANNA ANJANEYULU
       </text>
-      <!-- Main Glowing Name in the Middle -->
-      <text x="0" y="194" class="sans" font-size="78" font-weight="900" letter-spacing="4" fill="url(#name-grad)" filter="url(#text-glow)">
-        SAI PRASANNA
+      <text x="0" y="175" class="sans" font-size="60" font-weight="900" letter-spacing="3" fill="url(#name-grad)" filter="url(#text-glow)">
+        SAI PRASANNA ANJANEYULU
       </text>
 
-      <!-- Neon Accent Line -->
-      <rect x="-210" y="218" width="420" height="3" rx="1.5" fill="url(#neon-bar)" filter="url(#glow)"/>
+      <rect x="-230" y="198" width="460" height="3" rx="1.5" fill="url(#neon-bar)" filter="url(#glow)"/>
 
-      <!-- Short Catchy Subtitle -->
-      <text x="0" y="256" class="sans" font-size="21" font-weight="500" fill="#cbd5e1" letter-spacing="0.4">
-        Autonomous AI · 3D Digital Twins · Full-Stack Engineering
+      <text x="0" y="236" class="sans" font-size="22" font-weight="600" fill="#F5F5F7" letter-spacing="0.5">
+        I Don't Just Write Code. I Create Worlds.
+      </text>
+      <text x="0" y="268" class="mono" font-size="12.5" font-weight="600" letter-spacing="2" fill="#00E5FF">
+        AI DEVELOPER  |  3D ARTIST  |  CREATIVE TECHNOLOGIST
       </text>
 
-      <!-- Interactive CTA Pill -->
       <g transform="translate(0, 318)">
-        <rect x="-185" y="0" width="370" height="40" rx="20" fill="#0f172a" fill-opacity="0.9" stroke="url(#neon-bar)" stroke-width="1.4"/>
-        <text x="0" y="24.5" class="mono" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#e0f2fe">
-          ✦ CLICK FOR 3D 4K WEB PORTFOLIO ✦
+        <rect x="-195" y="0" width="390" height="44" rx="22" fill="#050508" fill-opacity="0.92" stroke="url(#neon-bar)" stroke-width="1.6"/>
+        <text x="0" y="26.5" class="mono" font-size="13" font-weight="700" letter-spacing="1.8" fill="#F5F5F7">
+          ✦ ENTER MY 3D UNIVERSE ✦
         </text>
       </g>
 
-      <!-- Bottom Hint -->
-      <text x="0" y="405" class="mono" font-size="11.5" letter-spacing="1.6" fill="#94a3b8">
-        ↓ CLICK ANY 3D PROJECT MODEL BELOW TO OPEN REPOSITORY ↓
+      <text x="0" y="408" class="mono" font-size="11" letter-spacing="1.6" fill="#94a3b8">
+        THE FUTURE IS NOT FOUND. IT IS CREATED.
       </text>
     </g>
   </g>
-
-  <!-- Outer Glass Border -->
   <rect x="1" y="1" width="1438" height="458" rx="24" fill="none" stroke="url(#neon-bar)" stroke-opacity="0.5" stroke-width="1.5"/>
 </svg>
