@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="100%" height="100%" role="img" aria-label="AgriShield AI 3D Project Card">
+  <defs>
+    <radialGradient id="bg" cx="75%" cy="50%" r="68%">
+      <stop offset="0%" stop-color="#063b2f"/>
+      <stop offset="55%" stop-color="#07131e"/>
+      <stop offset="100%" stop-color="#050811"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="terrain-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.45"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clip"><rect x="1" y="1" width="678" height="298" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    @keyframes hover-drone { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-12px); } }
+    @keyframes scan-cone { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.7; } }
+    @keyframes pulse-layer { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    .drone { animation: hover-drone 3.6s ease-in-out infinite; }
+    .cone { animation: scan-cone 2.4s ease-in-out infinite; }
+    .layer-top { animation: pulse-layer 4.2s ease-in-out infinite; }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="680" height="300" fill="url(#bg)"/>
+    <circle cx="525" cy="145" r="145" fill="#10b981" opacity="0.1"/>
+
+    <!-- Left Info -->
+    <g transform="translate(34, 44)">
+      <rect x="0" y="0" width="154" height="24" rx="12" fill="#064e3b" fill-opacity="0.6" stroke="#34d399" stroke-opacity="0.45"/>
+      <text x="14" y="16" class="mono" font-size="10.5" font-weight="700" fill="#6ee7b7">01 · 3D SPATIAL AI</text>
+
+      <text x="0" y="66" class="sans" font-size="30" font-weight="800" fill="#ffffff">AgriShield AI</text>
+      <text x="0" y="98" class="sans" font-size="14.5" fill="#cbd5e1">Autonomous AI Agronomy &amp;</text>
+      <text x="0" y="119" class="sans" font-size="14.5" fill="#cbd5e1">Spatial 3D GIS Platform.</text>
+
+      <g transform="translate(0, 146)" class="mono" font-size="11" font-weight="600">
+        <rect x="0" y="0" width="70" height="25" rx="6" fill="#0f172a" stroke="#10b981" stroke-opacity="0.45"/>
+        <text x="35" y="16" text-anchor="middle" fill="#a7f3d0">Gemini</text>
+        <rect x="78" y="0" width="78" height="25" rx="6" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.45"/>
+        <text x="117" y="16" text-anchor="middle" fill="#a5f3fc">Three.js</text>
+        <rect x="164" y="0" width="76" height="25" rx="6" fill="#0f172a" stroke="#34d399" stroke-opacity="0.45"/>
+        <text x="202" y="16" text-anchor="middle" fill="#6ee7b7">React 19</text>
+      </g>
+
+      <text x="0" y="216" class="mono" font-size="11.5" font-weight="700" fill="#34d399">OPEN PROJECT ↗</text>
+    </g>
+
+    <!-- Right 3D Model: Isometric 3D Terrain + Hovering Scanner Drone -->
+    <g transform="translate(515, 168)">
+      <!-- Base Isometric Terrain Slab -->
+      <polygon points="0,-24 95,22 0,68 -95,22" fill="#064e3b" fill-opacity="0.55" stroke="#10b981" stroke-width="1.2"/>
+      <polygon points="-95,22 0,68 0,86 -95,40" fill="#022c22" stroke="#059669" stroke-width="1"/>
+      <polygon points="0,68 95,22 95,40 0,86" fill="#064e3b" stroke="#10b981" stroke-width="1"/>
+
+      <!-- Elevated 3D NDVI Relief Block -->
+      <g class="layer-top">
+        <polygon points="0,-46 62,-16 0,14 -62,-16" fill="url(#terrain-top)" stroke="#6ee7b7" stroke-width="1.4"/>
+        <polygon points="-62,-16 0,14 0,32 -62,2" fill="#047857" fill-opacity="0.7" stroke="#34d399" stroke-width="1"/>
+        <polygon points="0,14 62,-16 62,2 0,32" fill="#0e7490" fill-opacity="0.7" stroke="#22d3ee" stroke-width="1"/>
+        <!-- Isometric Grid Lines on Top -->
+        <line x1="-31" y1="-31" x2="31" y2="-1" stroke="#a7f3d0" stroke-opacity="0.45" stroke-width="1"/>
+        <line x1="-31" y1="-1" x2="31" y2="-31" stroke="#a7f3d0" stroke-opacity="0.45" stroke-width="1"/>
+      </g>
+
+      <!-- Scanning Laser Cone -->
+      <polygon class="cone" points="0,-88 -42,-16 42,-16" fill="#22d3ee" fill-opacity="0.16" stroke="#67e8f9" stroke-opacity="0.45" stroke-dasharray="4 3"/>
+
+      <!-- Hovering 3D Drone / Satellite Node -->
+      <g class="drone" transform="translate(0, -92)">
+        <line x1="-30" y1="-8" x2="30" y2="8" stroke="#6ee7b7" stroke-width="2"/>
+        <line x1="-30" y1="8" x2="30" y2="-8" stroke="#22d3ee" stroke-width="2"/>
+        <ellipse cx="-30" cy="-8" rx="11" ry="4" fill="none" stroke="#a7f3d0" stroke-width="1.3"/>
+        <ellipse cx="30" cy="8" rx="11" ry="4" fill="none" stroke="#a7f3d0" stroke-width="1.3"/>
+        <ellipse cx="-30" cy="8" rx="11" ry="4" fill="none" stroke="#67e8f9" stroke-width="1.3"/>
+        <ellipse cx="30" cy="-8" rx="11" ry="4" fill="none" stroke="#67e8f9" stroke-width="1.3"/>
+        <polygon points="0,-10 14,0 0,10 -14,0" fill="#22d3ee" filter="url(#glow)"/>
+      </g>
+    </g>
+  </g>
+  <rect x="1" y="1" width="678" height="298" rx="18" fill="none" stroke="url(#accent)" stroke-opacity="0.45" stroke-width="1.5"/>
+</svg>
