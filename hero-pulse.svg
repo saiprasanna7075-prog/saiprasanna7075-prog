@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 56" width="1200" height="56" role="img" aria-label="Animated Cyberpunk Telemetry Divider">
+  <defs>
+    <linearGradient id="line-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050508" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="80%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#050508" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    @keyframes sweep { 0% { transform: translateX(-280px); } 100% { transform: translateX(1240px); } }
+    @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    .beam { animation: sweep 3.8s linear infinite; }
+    .dot { animation: pulse 2s ease-in-out infinite; }
+  </style>
+  <rect width="1200" height="56" rx="12" fill="#050508"/>
+  <rect x="20" y="27" width="1160" height="2" fill="url(#line-grad)" opacity="0.45"/>
+  <rect class="beam" x="0" y="26" width="240" height="4" rx="2" fill="#00E5FF"/>
+  <rect x="370" y="12" width="460" height="32" rx="16" fill="#0b0e1a" stroke="#00E5FF" stroke-opacity="0.45" stroke-width="1"/>
+  <circle class="dot" cx="394" cy="28" r="4" fill="#00E5FF"/>
+  <text x="600" y="32" text-anchor="middle" class="mono" font-size="12" font-weight="700" letter-spacing="2" fill="#F5F5F7">
+    AI DEVELOPER · 3D ARTIST · CREATIVE TECHNOLOGIST
+  </text>
+  <circle class="dot" cx="806" cy="28" r="4" fill="#D4AF37"/>
+</svg>
