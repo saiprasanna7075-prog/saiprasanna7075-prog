@@ -26,32 +26,26 @@
   <a href="https://github.com/saiprasanna7075-prog/agrishield-ai">
     <img src="./cards/agrishield-ai.svg" alt="AgriShield AI" width="49%" />
   </a>
+  <a href="https://github.com/saiprasanna7075-prog/neuroml-studio">
+    <img src="./cards/neuroml-studio.svg" alt="NeuroML Studio" width="49%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/saiprasanna7075-prog/fall-detection">
+    <img src="./cards/fall-detection.svg" alt="Fall Detection" width="49%" />
+  </a>
   <a href="https://github.com/saiprasanna7075-prog/smart-predictive-maintenance-ai">
     <img src="./cards/smart-predictive-maintenance-ai.svg" alt="Smart Predictive Maintenance AI" width="49%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/saiprasanna7075-prog/neuroml-studio">
-    <img src="./cards/neuroml-studio.svg" alt="NeuroML Studio" width="49%" />
+  <a href="https://github.com/saiprasanna7075-prog/hostel-management-system">
+    <img src="./cards/hostel-management-system.svg" alt="Hostel Management System" width="49%" />
   </a>
   <a href="https://github.com/saiprasanna7075-prog/ai-answer-auditor">
     <img src="./cards/ai-answer-auditor.svg" alt="AI Answer Auditor" width="49%" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/saiprasanna7075-prog/mediconnect">
-    <img src="./cards/mediconnect.svg" alt="MediConnect" width="49%" />
-  </a>
-  <a href="https://github.com/saiprasanna7075-prog/fall-detection">
-    <img src="./cards/fall-detection.svg" alt="Fall Detection" width="49%" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/saiprasanna7075-prog/hostel-management-system">
-    <img src="./cards/hostel-management-system.svg" alt="Hostel Management System" width="49%" />
   </a>
 </p>
 
