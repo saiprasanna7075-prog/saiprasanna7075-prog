@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="./images/hero-sai.jpg" alt="SAI PRASANNA ANJANEYULU — I Don't Just Write Code. I Create Worlds." width="100%" />
+  <a href="https://saiprasanna7075-prog.github.io/">
+    <img src="./hero-animated.svg" alt="SAI PRASANNA ANJANEYULU — Animated 3D Hero" width="100%" />
+  </a>
 </div>
 
 <div align="center">
@@ -14,11 +16,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/saiprasanna7075-prog?tab=repositories">
-    <img src="https://img.shields.io/badge/⚡_Verified_Projects-6_Repositories-00E5FF?style=for-the-badge&labelColor=050508" alt="6 Repositories" />
-  </a>
   <a href="https://saiprasanna7075-prog.github.io/">
-    <img src="https://img.shields.io/badge/🌐_Interactive_3D_Web-Launch_Experience-D4AF37?style=for-the-badge&labelColor=050508" alt="Interactive 3D Web" />
+    <img src="https://img.shields.io/badge/✦_MOVE_%26_ROTATE_3D_MODELS_LIVE-4K_Interactive_WebGL-00E5FF?style=for-the-badge&labelColor=050508" alt="Move and Rotate 3D Models Live" />
+  </a>
+  <a href="https://github.com/saiprasanna7075-prog?tab=repositories">
+    <img src="https://img.shields.io/badge/⚡_Verified_Projects-6_Repositories-8B5CF6?style=for-the-badge&labelColor=050508" alt="6 Repositories" />
   </a>
 </p>
 
