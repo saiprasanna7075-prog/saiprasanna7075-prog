@@ -16,17 +16,23 @@
 </p>
 
 <p align="center">
-  <a href="https://saiprasanna7075-prog.github.io/">
-    <img src="https://img.shields.io/badge/✦_MOVE_%26_ROTATE_3D_MODELS_LIVE-4K_Interactive_WebGL-00E5FF?style=for-the-badge&labelColor=050508" alt="Move and Rotate 3D Models Live" />
+  <a href="https://saiprasanna7075-prog.github.io/#/">
+    <img src="https://img.shields.io/badge/01_3D_Studio_Room-Home-d39b5f?style=for-the-badge&labelColor=101114" alt="3D Studio Room" />
   </a>
-  <a href="https://github.com/saiprasanna7075-prog?tab=repositories">
-    <img src="https://img.shields.io/badge/⚡_Verified_Projects-6_Repositories-8B5CF6?style=for-the-badge&labelColor=050508" alt="6 Repositories" />
+  <a href="https://saiprasanna7075-prog.github.io/#/work">
+    <img src="https://img.shields.io/badge/02_Selected_Work-6_Case_Studies-ede7db?style=for-the-badge&labelColor=101114" alt="Selected Work" />
+  </a>
+  <a href="https://saiprasanna7075-prog.github.io/#/about">
+    <img src="https://img.shields.io/badge/03_About_%26_Shipping_Log-Toolkit-d39b5f?style=for-the-badge&labelColor=101114" alt="About and Shipping Log" />
+  </a>
+  <a href="https://saiprasanna7075-prog.github.io/#/contact">
+    <img src="https://img.shields.io/badge/04_Contact-Let's_Talk-ede7db?style=for-the-badge&labelColor=101114" alt="Contact" />
   </a>
 </p>
 
 ---
 
-<h2 align="center">🚀 Featured Projects — Click Any 3D Image to Open Repository</h2>
+<h2 align="center">🚀 Selected Work — Click Any 3D Project to Open Repository</h2>
 
 <table>
   <tr>
@@ -39,6 +45,7 @@
       <code>React 19</code> · <code>TypeScript</code> · <code>Three.js</code> · <code>Gemini</code> · <code>D3.js</code></p>
       <p align="center">
         <a href="https://github.com/saiprasanna7075-prog/agrishield-ai"><strong>Repository ↗</strong></a> &nbsp;|&nbsp;
+        <a href="https://saiprasanna7075-prog.github.io/#/work/agrishield-ai"><strong>Case Study ↗</strong></a> &nbsp;|&nbsp;
         <a href="https://ais-pre-6nntawzgzljde3dfmrd3bp-95061770148.asia-east1.run.app"><strong>Live Demo ↗</strong></a>
       </p>
     </td>
@@ -51,6 +58,7 @@
       <code>TypeScript</code> · <code>Three.js</code> · <code>Python</code> · <code>SHAP</code></p>
       <p align="center">
         <a href="https://github.com/saiprasanna7075-prog/neuroml-studio"><strong>Repository ↗</strong></a> &nbsp;|&nbsp;
+        <a href="https://saiprasanna7075-prog.github.io/#/work/neuroml-studio"><strong>Case Study ↗</strong></a> &nbsp;|&nbsp;
         <a href="https://saiprasanna7075-prog.github.io/neuroml-studio/"><strong>Live Demo ↗</strong></a>
       </p>
     </td>
@@ -64,7 +72,8 @@
       <p align="center">Vision-based real-time fall detection pipeline combining YOLOv8, ByteTrack multi-person tracking &amp; MediaPipe Pose.<br/>
       <code>Python</code> · <code>YOLOv8</code> · <code>ByteTrack</code> · <code>MediaPipe</code></p>
       <p align="center">
-        <a href="https://github.com/saiprasanna7075-prog/fall-detection"><strong>Repository ↗</strong></a>
+        <a href="https://github.com/saiprasanna7075-prog/fall-detection"><strong>Repository ↗</strong></a> &nbsp;|&nbsp;
+        <a href="https://saiprasanna7075-prog.github.io/#/work/fall-detection"><strong>Case Study ↗</strong></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -76,6 +85,7 @@
       <code>React</code> · <code>TypeScript</code> · <code>Three.js</code> · <code>PyTorch</code> · <code>XGBoost</code></p>
       <p align="center">
         <a href="https://github.com/saiprasanna7075-prog/smart-predictive-maintenance-ai"><strong>Repository ↗</strong></a> &nbsp;|&nbsp;
+        <a href="https://saiprasanna7075-prog.github.io/#/work/smart-predictive-maintenance-ai"><strong>Case Study ↗</strong></a> &nbsp;|&nbsp;
         <a href="https://saiprasanna7075-prog.github.io/smart-predictive-maintenance-ai/"><strong>Live Demo ↗</strong></a>
       </p>
     </td>
@@ -90,6 +100,7 @@
       <code>Next.js 14</code> · <code>TypeScript</code> · <code>Prisma</code> · <code>PostgreSQL</code></p>
       <p align="center">
         <a href="https://github.com/saiprasanna7075-prog/hostel-management-system"><strong>Repository ↗</strong></a> &nbsp;|&nbsp;
+        <a href="https://saiprasanna7075-prog.github.io/#/work/hostel-management-system"><strong>Case Study ↗</strong></a> &nbsp;|&nbsp;
         <a href="https://hostel-management-system-eight-sigma.vercel.app"><strong>Live Demo ↗</strong></a>
       </p>
     </td>
@@ -101,7 +112,8 @@
       <p align="center">Real-time AI answer verification &amp; error-diagnosis Chrome/Edge extension, FastAPI server &amp; Streamlit dashboard with Gemini 2.5 Flash.<br/>
       <code>Python</code> · <code>FastAPI</code> · <code>Streamlit</code> · <code>Gemini</code></p>
       <p align="center">
-        <a href="https://github.com/saiprasanna7075-prog/ai-answer-auditor"><strong>Repository ↗</strong></a>
+        <a href="https://github.com/saiprasanna7075-prog/ai-answer-auditor"><strong>Repository ↗</strong></a> &nbsp;|&nbsp;
+        <a href="https://saiprasanna7075-prog.github.io/#/work/ai-answer-auditor"><strong>Case Study ↗</strong></a>
       </p>
     </td>
   </tr>
@@ -109,10 +121,10 @@
 
 ---
 
-<h3 align="center">🌌 Skills &amp; Technologies</h3>
+<h3 align="center">🌌 The Toolkit</h3>
 
 <p align="center">
-  <code>Python</code> · <code>Java</code> · <code>MATLAB</code> · <code>Artificial Intelligence</code> · <code>Machine Learning</code> · <code>Computer Vision</code> · <code>Data Science</code> · <code>Blender</code> · <code>Three.js</code> · <code>GitHub</code>
+  <code>Python</code> · <code>PyTorch</code> · <code>YOLOv8</code> · <code>XGBoost</code> · <code>SHAP</code> · <code>TypeScript</code> · <code>React 19</code> · <code>Next.js 14</code> · <code>FastAPI</code> · <code>Three.js</code> · <code>Blender</code> · <code>MATLAB</code>
 </p>
 
 <p align="center">
