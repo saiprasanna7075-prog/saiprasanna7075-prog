@@ -9,7 +9,7 @@
     <img src="https://img.shields.io/badge/01_Interactive_Portfolio-Home-b87320?style=for-the-badge&labelColor=faf6ee" alt="Home" />
   </a>
   <a href="https://saiprasanna7075-prog.github.io/#/work">
-    <img src="https://img.shields.io/badge/02_Selected_Work-7_Case_Studies-0f766e?style=for-the-badge&labelColor=faf6ee" alt="Selected Work" />
+    <img src="https://img.shields.io/badge/02_Selected_Work-8_Case_Studies-0f766e?style=for-the-badge&labelColor=faf6ee" alt="Selected Work" />
   </a>
   <a href="https://saiprasanna7075-prog.github.io/#/about">
     <img src="https://img.shields.io/badge/03_About_%26_Shipping_Log-Toolkit-b87320?style=for-the-badge&labelColor=faf6ee" alt="About" />
@@ -112,9 +112,9 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/saiprasanna7075-prog/carebridge-ai">
-        <img src="./images/carebridge-ai.jpg" alt="CareBridge AI" width="52%" />
+        <img src="./images/carebridge-ai.jpg" alt="CareBridge AI" width="100%" />
       </a>
       <h3 align="center">07 · CareBridge AI</h3>
       <p align="center">3D CareBuddy Welcome, 6-Language CareMate Voice AI, Smart Medicine Reminders &amp; Emergency SOS Platform for India.<br/>
@@ -123,6 +123,19 @@
         <a href="https://github.com/saiprasanna7075-prog/carebridge-ai"><strong>Repository ↗</strong></a> &nbsp;|&nbsp;
         <a href="https://saiprasanna7075-prog.github.io/#/work/carebridge-ai"><strong>Case Study ↗</strong></a> &nbsp;|&nbsp;
         <a href="https://carebridge-ai-lime.vercel.app"><strong>Live Demo ↗</strong></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/saiprasanna7075-prog/mediconnect">
+        <img src="./images/mediconnect.jpg" alt="MediConnect 2.0" width="100%" />
+      </a>
+      <h3 align="center">08 · MediConnect 2.0</h3>
+      <p align="center">Unified Cross-Hospital Patient Medical ID, Scannable QR Health Passport &amp; 4,416+ India Hospitals Directory with Neon Postgres Sync.<br/>
+      <code>React 19</code> · <code>TypeScript</code> · <code>Neon Postgres</code> · <code>Tailwind v4</code> · <code>jsQR</code></p>
+      <p align="center">
+        <a href="https://github.com/saiprasanna7075-prog/mediconnect"><strong>Repository ↗</strong></a> &nbsp;|&nbsp;
+        <a href="https://saiprasanna7075-prog.github.io/#/work/mediconnect"><strong>Case Study ↗</strong></a> &nbsp;|&nbsp;
+        <a href="https://mediconnect-roan-ten.vercel.app"><strong>Live Demo ↗</strong></a>
       </p>
     </td>
   </tr>
