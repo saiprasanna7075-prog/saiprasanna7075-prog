@@ -9,7 +9,7 @@
     <img src="https://img.shields.io/badge/01_Interactive_Portfolio-Home-b87320?style=for-the-badge&labelColor=faf6ee" alt="Home" />
   </a>
   <a href="https://saiprasanna7075-prog.github.io/#/work">
-    <img src="https://img.shields.io/badge/02_Selected_Work-6_Case_Studies-0f766e?style=for-the-badge&labelColor=faf6ee" alt="Selected Work" />
+    <img src="https://img.shields.io/badge/02_Selected_Work-7_Case_Studies-0f766e?style=for-the-badge&labelColor=faf6ee" alt="Selected Work" />
   </a>
   <a href="https://saiprasanna7075-prog.github.io/#/about">
     <img src="https://img.shields.io/badge/03_About_%26_Shipping_Log-Toolkit-b87320?style=for-the-badge&labelColor=faf6ee" alt="About" />
@@ -111,6 +111,21 @@
       </p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/saiprasanna7075-prog/carebridge-ai">
+        <img src="./images/carebridge-ai.jpg" alt="CareBridge AI" width="52%" />
+      </a>
+      <h3 align="center">07 · CareBridge AI</h3>
+      <p align="center">3D CareBuddy Welcome, 6-Language CareMate Voice AI, Smart Medicine Reminders &amp; Emergency SOS Platform for India.<br/>
+      <code>Next.js 16</code> · <code>React 19</code> · <code>Three.js</code> · <code>TypeScript</code> · <code>PWA</code></p>
+      <p align="center">
+        <a href="https://github.com/saiprasanna7075-prog/carebridge-ai"><strong>Repository ↗</strong></a> &nbsp;|&nbsp;
+        <a href="https://saiprasanna7075-prog.github.io/#/work/carebridge-ai"><strong>Case Study ↗</strong></a> &nbsp;|&nbsp;
+        <a href="https://carebridge-ai-lime.vercel.app"><strong>Live Demo ↗</strong></a>
+      </p>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -118,7 +133,7 @@
 <h3 align="center">🌌 The Toolkit</h3>
 
 <p align="center">
-  <code>Python</code> · <code>PyTorch</code> · <code>YOLOv8</code> · <code>XGBoost</code> · <code>SHAP</code> · <code>TypeScript</code> · <code>React 19</code> · <code>Next.js 14</code> · <code>FastAPI</code> · <code>Three.js</code> · <code>Blender</code> · <code>MATLAB</code>
+  <code>Python</code> · <code>PyTorch</code> · <code>YOLOv8</code> · <code>XGBoost</code> · <code>SHAP</code> · <code>TypeScript</code> · <code>React 19</code> · <code>Next.js 16</code> · <code>FastAPI</code> · <code>Three.js</code> · <code>Blender</code> · <code>MATLAB</code>
 </p>
 
 <p align="center">
