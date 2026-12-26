@@ -6,16 +6,19 @@
 
 <p align="center">
   <a href="https://saiprasanna7075-prog.github.io/#/">
-    <img src="https://img.shields.io/badge/01_Interactive_Portfolio-Home-b87320?style=for-the-badge&labelColor=faf6ee" alt="Home" />
+    <img src="https://img.shields.io/badge/01_Home-Editorial_Studio-c9a66b?style=for-the-badge&labelColor=0b0a09" alt="Home" />
+  </a>
+  <a href="https://saiprasanna7075-prog.github.io/#projects-showcase">
+    <img src="https://img.shields.io/badge/02_PROJECTVERSE-3D_Floating_Islands-d4af7a?style=for-the-badge&labelColor=0b0a09" alt="PROJECTVERSE" />
   </a>
   <a href="https://saiprasanna7075-prog.github.io/#/work">
-    <img src="https://img.shields.io/badge/02_Selected_Work-8_Case_Studies-0f766e?style=for-the-badge&labelColor=faf6ee" alt="Selected Work" />
+    <img src="https://img.shields.io/badge/03_Selected_Work-8_Case_Studies-c9a66b?style=for-the-badge&labelColor=0b0a09" alt="Selected Work" />
   </a>
   <a href="https://saiprasanna7075-prog.github.io/#/about">
-    <img src="https://img.shields.io/badge/03_About_%26_Shipping_Log-Toolkit-b87320?style=for-the-badge&labelColor=faf6ee" alt="About" />
+    <img src="https://img.shields.io/badge/04_About-Bio_%26_Toolkit-d4af7a?style=for-the-badge&labelColor=0b0a09" alt="About" />
   </a>
   <a href="https://saiprasanna7075-prog.github.io/#/contact">
-    <img src="https://img.shields.io/badge/04_Contact-Let's_Talk-0f766e?style=for-the-badge&labelColor=faf6ee" alt="Contact" />
+    <img src="https://img.shields.io/badge/05_Contact-Get_in_Touch-c9a66b?style=for-the-badge&labelColor=0b0a09" alt="Contact" />
   </a>
 </p>
 
@@ -24,9 +27,11 @@
   <em>B.Tech Computer Science — Artificial Intelligence &amp; Data Science · Amrita Vishwa Vidyapeetham</em>
 </p>
 
----
-
-<h2 align="center">✨ Selected Work — Verified GitHub Repositories</h2>
+<div align="center">
+  <a href="https://saiprasanna7075-prog.github.io/#projects-showcase">
+    <img src="./crafted-banner.svg" alt="Crafted with Passion — Verified Repository Gallery" width="100%" />
+  </a>
+</div>
 
 <table>
   <tr>

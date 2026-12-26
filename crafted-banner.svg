@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 210" width="1280" height="210" role="img" aria-label="Crafted with Passion — Beyond the Code">
+  <defs>
+    <linearGradient id="banner-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0a09"/>
+      <stop offset="50%" stop-color="#17130f"/>
+      <stop offset="100%" stop-color="#090807"/>
+    </linearGradient>
+    <linearGradient id="wave-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c9a66b" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#e8cc93" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#c9a66b" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#c9a66b" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect width="1280" height="210" rx="18"/>
+    </clipPath>
+  </defs>
+  <style>
+    .serif { font-family: Georgia, "Times New Roman", serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    @keyframes driftA { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(-32px); } }
+    @keyframes driftB { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(30px); } }
+    @keyframes kineticEcho { 0%, 100% { opacity: 0.08; transform: translateY(0px); } 50% { opacity: 0.22; transform: translateY(-4px); } }
+    @keyframes sparkle { 0%, 100% { opacity: 0.2; } 50% { opacity: 0.9; } }
+    .wA { animation: driftA 9s ease-in-out infinite; }
+    .wB { animation: driftB 11s ease-in-out infinite; }
+    .echo { animation: kineticEcho 6s ease-in-out infinite; }
+    .s1 { animation: sparkle 4s ease-in-out infinite; }
+    .s2 { animation: sparkle 5.5s ease-in-out infinite 1.2s; }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="1280" height="210" fill="url(#banner-bg)"/>
+
+    <!-- Kinetic Repeating Serif Ghost Typography (La Tavola motif) -->
+    <text x="640" y="132" text-anchor="middle" class="serif echo" font-size="96" font-style="italic" font-weight="700" fill="#c9a66b" letter-spacing="4">
+      Crafted with Passion
+    </text>
+
+    <!-- Dual Glowing Champagne-Gold Flowing Wave Ribbons -->
+    <g class="wA">
+      <path d="M -80 120 Q 260 55 640 125 T 1360 105" fill="none" stroke="url(#wave-gold)" stroke-width="1.8"/>
+    </g>
+    <g class="wB">
+      <path d="M -80 142 Q 320 190 700 108 T 1360 148" fill="none" stroke="url(#wave-gold)" stroke-width="1.2" opacity="0.65"/>
+    </g>
+
+    <!-- Subtle Golden Bokeh Sparks -->
+    <circle class="s1" cx="185" cy="54" r="2.2" fill="#e8cc93"/>
+    <circle class="s2" cx="420" cy="166" r="2.5" fill="#c9a66b"/>
+    <circle class="s1" cx="870" cy="48" r="2.3" fill="#e8cc93"/>
+    <circle class="s2" cx="1115" cy="158" r="2.6" fill="#d4af7a"/>
+
+    <!-- Foreground Crisp Serif Headline & Subtitle -->
+    <text x="640" y="54" text-anchor="middle" class="mono" font-size="11" font-weight="700" letter-spacing="4" fill="#d4af7a">
+      VERIFIED REPOSITORY GALLERY
+    </text>
+    <text x="640" y="114" text-anchor="middle" class="serif" font-size="46" font-weight="700" fill="#f5f0e6">
+      Crafted with <tspan font-style="italic" fill="#e8cc93">Passion</tspan>
+    </text>
+    <text x="640" y="152" text-anchor="middle" class="mono" font-size="12" letter-spacing="2" fill="#a89f91">
+      8 VERIFIED OPEN-SOURCE WORLDS · CLICK ANY PROJECT OR LAUNCH PROJECTVERSE ↗
+    </text>
+  </g>
+  <rect x="1" y="1" width="1278" height="208" rx="18" fill="none" stroke="#c9a66b" stroke-opacity="0.35" stroke-width="1.2"/>
+</svg>
